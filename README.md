@@ -2,7 +2,7 @@
 
 Otwarty zbiór danych o dywidendach spółek z Giełdy Papierów Wartościowych w Warszawie (rynek główny): dywidendy uchwalone przez walne zgromadzenia i zaliczki postanowione przez zarządy, z terminami, stopą i linkiem do raportu spółki na gpw.pl.
 
-**Stan na 21.12.2026: 1723 wypłaty z 245 spółek**, pierwsze notowanie bez dywidendy od 09.01.2015 do 21.12.2026.
+**Stan na 22.12.2026: 1724 wypłaty z 245 spółek**, pierwsze notowanie bez dywidendy od 09.01.2015 do 21.12.2026.
 
 Ten sam plik, odświeżany po sesjach GPW, jest do pobrania w kalendarzu dywidend na staax.pl: [staax.pl/stockstaax/dywidendy](https://staax.pl/stockstaax/dywidendy/). Tam też strona każdej spółki z historią wypłat, najbliższe dywidendy i kalendarz do subskrypcji (Google, Apple, Outlook).
 
@@ -46,4 +46,4 @@ Zestawienie faktów, nie rekomendacja ani porada inwestycyjna. Dane mogą zawier
 
 ## English
 
-Open dataset of dividends paid by companies listed on the main market of the Warsaw Stock Exchange (GPW): dividends approved by general meetings and interim dividends decided by management boards, with record and payment dates, yield and a link to the company's current report on gpw.pl. Not complete: payouts whose amounts could not be read from the reports are missing. As of 21.12.2026: 1723 payouts from 245 companies. Semicolon-separated UTF-8 CSV with BOM, decimal comma, ISO dates; column names in Polish (see the table above). Licence: CC BY 4.0, attribution "Staax, staax.pl" with a link to https://staax.pl/stockstaax/dywidendy/. Facts only, not investment advice.
+Open dataset of dividends paid by companies listed on the main market of the Warsaw Stock Exchange (GPW): dividends approved by general meetings and interim dividends decided by management boards, with record and payment dates, yield and a link to the company's current report on gpw.pl. Not complete: payouts whose amounts could not be read from the reports are missing. As of 22.12.2026: 1724 payouts from 245 companies. Semicolon-separated UTF-8 CSV with BOM, decimal comma, ISO dates; column names in Polish (see the table above). Licence: CC BY 4.0, attribution "Staax, staax.pl" with a link to https://staax.pl/stockstaax/dywidendy/. Facts only, not investment advice.
