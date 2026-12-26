@@ -2,7 +2,7 @@
 
 Otwarty zbiór danych o dywidendach spółek z Giełdy Papierów Wartościowych w Warszawie (rynek główny): dywidendy uchwalone przez walne zgromadzenia i zaliczki postanowione przez zarządy, z terminami, stopą i linkiem do źródła: raportu spółki, a gdzie go nie ma na gpw.pl, jej dokumentu albo strony.
 
-**Stan na 23.12.2026: 1967 wypłat z 270 spółek**, pierwsze notowanie bez dywidendy od 09.01.2015 do 23.12.2026.
+**Stan na 26.12.2026: 1967 wypłat z 270 spółek**, pierwsze notowanie bez dywidendy od 09.01.2015 do 23.12.2026.
 
 Ten sam plik, odświeżany po sesjach GPW, jest do pobrania w kalendarzu dywidend na staax.pl: [staax.pl/stockstaax/dywidendy](https://staax.pl/stockstaax/dywidendy/). Tam też strona każdej spółki z historią wypłat, najbliższe dywidendy i kalendarz do subskrypcji (Google, Apple, Outlook).
 
@@ -46,4 +46,4 @@ Zestawienie faktów, nie rekomendacja ani porada inwestycyjna. Dane mogą zawier
 
 ## English
 
-Open dataset of dividends since 2015 paid by companies listed today on the main market of the Warsaw Stock Exchange (GPW): dividends approved by general meetings and interim dividends decided by management boards, with record and payment dates, yield and a link to the source (the company's current report or, where there is none, its own document or website). Companies that have left the exchange are not included; payouts missing from the exchange's own calendar, for example from a company's NewConnect period, may be incomplete. As of 23.12.2026: 1967 payouts from 270 companies. Semicolon-separated UTF-8 CSV with BOM, decimal comma, ISO dates; column names in Polish (see the table above). Licence: CC BY 4.0, attribution "Staax, staax.pl" with a link to https://staax.pl/stockstaax/dywidendy/. Facts only, not investment advice.
+Open dataset of dividends since 2015 paid by companies listed today on the main market of the Warsaw Stock Exchange (GPW): dividends approved by general meetings and interim dividends decided by management boards, with record and payment dates, yield and a link to the source (the company's current report or, where there is none, its own document or website). Companies that have left the exchange are not included; payouts missing from the exchange's own calendar, for example from a company's NewConnect period, may be incomplete. As of 26.12.2026: 1967 payouts from 270 companies. Semicolon-separated UTF-8 CSV with BOM, decimal comma, ISO dates; column names in Polish (see the table above). Licence: CC BY 4.0, attribution "Staax, staax.pl" with a link to https://staax.pl/stockstaax/dywidendy/. Facts only, not investment advice.
